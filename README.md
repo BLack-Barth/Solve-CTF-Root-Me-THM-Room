@@ -1,5 +1,6 @@
 # Solve-CTF-Root-Me-THM-Room
 
+
 <img width="1360" height="647" alt="image" src="https://github.com/user-attachments/assets/bcef8f3d-2e1a-43b0-b7f3-4d5392618f72" />
 
 
@@ -83,6 +84,8 @@ this command to find the path of the file root.txt .
 ```cat PATH_YOU_FIND/root.txt```
 
 you will see the flag!.
+
+[BLack Bart THM](https://tryhackme.com/p/BLackBart)
 
 ---
 
